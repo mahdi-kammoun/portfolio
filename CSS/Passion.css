@@ -1,0 +1,52 @@
+.passions {
+    width: min(100% - 3rem, 1000px);
+    margin: 0 auto;
+    padding: 5rem 0 6rem;
+    color: #fff;
+}
+
+.passions h1 {
+    margin-bottom: 0.75rem;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.passions-intro {
+    margin-bottom: 2rem;
+    color: #91919A;
+    line-height: 1.7;
+}
+
+.passions-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.passion-card {
+    padding: 1.5rem;
+    border: 1px solid #2A2A32;
+    border-radius: 12px;
+    background-color: #121218;
+}
+
+.passion-card h2 {
+    margin-bottom: 0.75rem;
+    color: #A29CFF;
+    font-size: 1.3rem;
+}
+
+.passion-card p {
+    color: #C4C4CC;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .passions {
+        width: min(100% - 2rem, 1000px);
+        padding: 3.5rem 0 4rem;
+    }
+
+    .passions-list {
+        grid-template-columns: 1fr;
+    }
+}

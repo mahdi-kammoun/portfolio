@@ -1,0 +1,115 @@
+.iit-page {
+    width: min(1120px, calc(100% - 3rem));
+    margin: 0 auto;
+    padding: clamp(3rem, 7vw, 6rem) 0;
+    color: #fff;
+}
+
+.iit-hero {
+    position: relative;
+    min-height: clamp(320px, 48vw, 560px);
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    border: 1px solid #2A2A32;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #242238, #111116);
+}
+
+.iit-campus-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.iit-hero::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgb(10 10 13 / 92%), rgb(10 10 13 / 8%) 75%);
+    content: "";
+}
+
+.iit-hero-caption {
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+    padding: clamp(1.5rem, 5vw, 3.5rem);
+}
+
+.iit-eyebrow {
+    margin-bottom: 0.8rem;
+    color: #A29CFF;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+}
+
+.iit-hero h1 {
+    font-size: clamp(2.2rem, 5.5vw, 4rem);
+    line-height: 1.12;
+    letter-spacing: -0.04em;
+}
+
+.iit-testimony {
+    max-width: 800px;
+    margin: clamp(4rem, 8vw, 6.5rem) auto;
+    text-align: center;
+}
+
+.iit-testimony h2,
+.iit-location h2 {
+    margin-bottom: 1rem;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.iit-testimony > p:last-child {
+    color: #A4A4AE;
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.iit-location-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.iit-location-heading h2 {
+    margin-bottom: 0;
+}
+
+.iit-location-heading > p {
+    padding-bottom: 0.25rem;
+    color: #A4A4AE;
+}
+
+.iit-map {
+    height: clamp(300px, 45vw, 440px);
+    overflow: hidden;
+    border: 1px solid #2A2A32;
+    border-radius: 14px;
+    background: #111116;
+}
+
+.iit-map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+@media (max-width: 600px) {
+    .iit-page {
+        width: min(100% - 2rem, 540px);
+        padding: 2.5rem 0 3.5rem;
+    }
+
+    .iit-location-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}

@@ -1,0 +1,159 @@
+main {
+    width: 100%;
+}
+
+.contact-section {
+    width: min(1120px, calc(100% - 3rem));
+    margin: 0 auto;
+    padding: clamp(4rem, 9vw, 8rem) 0;
+    display: grid;
+    grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.2fr);
+    gap: clamp(3rem, 8vw, 7rem);
+    align-items: start;
+}
+
+.contact-intro {
+    position: sticky;
+    top: 3rem;
+    padding-top: 0.5rem;
+}
+
+.contact-eyebrow {
+    margin-bottom: 1.25rem;
+    color: #A29CFF;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+}
+
+.contact-intro h1 {
+    max-width: 430px;
+    margin-bottom: 1.25rem;
+    color: #fff;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    line-height: 1.12;
+    letter-spacing: -0.04em;
+}
+
+.contact-intro > p:last-child {
+    max-width: 360px;
+    color: #A4A4AE;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    border: 1px solid #2A2A32;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #121218, #0E0E13);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.2rem;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.form-field label {
+    color: #E7E7EC;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.form-field input,
+.form-field textarea {
+    width: 100%;
+    padding: 0.95rem 1rem;
+    border: 1px solid #30303A;
+    border-radius: 9px;
+    outline: none;
+    background-color: #0A0A0D;
+    color: #fff;
+    font: inherit;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+    color: #777782;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+    border-color: #A29CFF;
+    box-shadow: 0 0 0 3px rgb(162 156 255 / 12%);
+}
+
+.form-field textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.contact-submit {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    min-height: 48px;
+    padding: 0.8rem 1.3rem;
+    border: 0;
+    border-radius: 9px;
+    background: #A29CFF;
+    color: #0A0A0D;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.contact-submit:hover {
+    transform: translateY(-2px);
+    background: #B8B3FF;
+}
+
+.contact-submit:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+.contact-form-note {
+    color: #777782;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 760px) {
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        padding: 4rem 0;
+    }
+
+    .contact-intro {
+        position: static;
+    }
+}
+
+@media (max-width: 520px) {
+    .contact-section {
+        width: min(100% - 2rem, 440px);
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-submit {
+        width: 100%;
+    }
+}

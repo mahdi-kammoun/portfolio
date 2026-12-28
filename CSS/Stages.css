@@ -1,0 +1,96 @@
+.experiences {
+    width: min(100% - 3rem, 1100px);
+    margin: 0 auto;
+    padding: 5rem 0 6rem;
+    color: #fff;
+}
+
+.experiences-intro {
+    margin-bottom: 2.5rem;
+}
+
+.experiences-label,
+.experience-type {
+    color: #A29CFF;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.experiences-intro h1 {
+    margin: 0.75rem 0;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.experiences-intro > p:last-child {
+    color: #91919A;
+    line-height: 1.7;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.experience-card {
+    position: relative;
+    min-height: 220px;
+    padding: 1.75rem;
+    overflow: hidden;
+    border: 1px solid #2A2A32;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #15151C, #0E0E13);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-4px);
+    border-color: #A29CFF;
+}
+
+.experience-number {
+    position: absolute;
+    top: 1rem;
+    right: 1.25rem;
+    color: #33313F;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.experience-type {
+    position: relative;
+    margin-bottom: 0.75rem;
+}
+
+.experience-card h2 {
+    position: relative;
+    max-width: 85%;
+    margin-bottom: 0.9rem;
+    font-size: 1.35rem;
+    line-height: 1.35;
+}
+
+.experience-card > p:last-child {
+    position: relative;
+    color: #91919A;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    .experiences {
+        width: min(100% - 2rem, 1100px);
+        padding: 3.5rem 0 4rem;
+    }
+
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .experience-card {
+        transition: none;
+    }
+}

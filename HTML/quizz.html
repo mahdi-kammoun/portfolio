@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="../CSS/quizz.css">
+    <link rel="stylesheet" href="../CSS/headfoot.css">
+    <script src="../quizz.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="Acceuil.html">Acceuil</a></li>
+                <li><a href="TpProj.html">Projets</a></li>
+                <li><a href="Experience.html">Expériences</a></li>
+                <li><a href="Parcours.html">Parcours</a></li>
+                <li><a href="Competences.html">Compétence</a></li>
+                <li><a href="Passion.html">Passions</a></li>
+                <li><a class="active" href="quizz.html">Quiz</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <p class="logo">m.</p>
+        <p> Mahdi KAMMOUN</p>
+    </header>
+    <main>
+        <section class="quiz" aria-labelledby="quiz-title">
+            <div class="quiz-intro">
+                <p class="quiz-label">À toi de jouer</p>
+                <h1 id="quiz-title">Mon quiz</h1>
+                <p>15 questions sur le gaming, le football et les capitales du monde.</p>
+            </div>
+
+            <form id="quiz-form">
+                <div id="question-list" class="question-list"></div>
+                <p id="quiz-message" class="quiz-message" aria-live="polite"></p>
+                <div class="quiz-actions">
+                    <button class="quiz-button" type="submit">Voir mon score</button>
+                    <button class="quiz-button quiz-button-secondary" id="restart-button" type="button" hidden>Recommencer</button>
+                </div>
+                <p id="quiz-result" class="quiz-result" aria-live="polite" hidden></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <ul>
+            <li><a href="https://www.facebook.com/Mahdi.Kammoun8" target="_blank"><img src="../images/facebook.png" alt="Facebook"></a></li>
+            <li><a href="https://github.com/mahdi-kammoun" target="_blank"><img src="../images/github.png" alt="GitHub"></a></li>
+            <li><a href="https://www.linkedin.com/in/mahdi-kammoun-8b5b5b20a/" target="_blank"><img src="../images/linkedin.png" alt="LinkedIn"></a></li>
+        </ul>
+        <p>&copy; 2026 Mahdi KAMMOUN. Tous droits réservés.</p>
+        <ul class="list2">
+            <li><a href="IIT.html">Coup d'œil à l'IIT</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
+    </footer>
+</body>
+</html>

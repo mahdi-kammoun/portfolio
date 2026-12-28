@@ -1,0 +1,169 @@
+.parcours {
+    width: min(100% - 3rem, 900px);
+    margin: 0 auto;
+    padding: 5rem 0 6rem;
+    color: #fff;
+}
+
+.parcours-intro {
+    max-width: 680px;
+    margin-bottom: 3rem;
+}
+
+.parcours-eyebrow,
+.parcours-level {
+    color: #A29CFF;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.parcours-intro h1 {
+    margin: 0.75rem 0 1rem;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.1;
+}
+
+.parcours-intro > p:last-child {
+    color: #91919A;
+    line-height: 1.7;
+}
+
+.parcours-list {
+    display: grid;
+    gap: 1rem;
+}
+
+.parcours-card {
+    overflow: hidden;
+    border: 1px solid #2A2A32;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #121218, #0E0E13);
+}
+
+.parcours-toggle {
+    display: flex;
+    width: 100%;
+    min-height: 112px;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.5rem;
+    border: 0;
+    color: inherit;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+}
+
+.parcours-toggle:hover,
+.parcours-toggle:focus-visible {
+    background-color: #17171F;
+}
+
+.parcours-toggle:focus-visible {
+    outline: 2px solid #A29CFF;
+    outline-offset: -3px;
+}
+
+.parcours-step {
+    color: #A29CFF;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.parcours-heading {
+    display: grid;
+    flex: 1;
+    gap: 0.4rem;
+}
+
+.parcours-level {
+    font-size: 0.7rem;
+}
+
+.parcours-title {
+    font-size: clamp(1.2rem, 3vw, 1.6rem);
+    font-weight: 600;
+}
+
+.parcours-icon {
+    display: grid;
+    width: 36px;
+    height: 36px;
+    place-items: center;
+    border: 1px solid #383744;
+    border-radius: 50%;
+    color: #A29CFF;
+    font-size: 1.5rem;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.parcours-toggle[aria-expanded="true"] .parcours-icon {
+    transform: rotate(45deg);
+    background-color: #242235;
+}
+
+.parcours-details {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 1.5rem;
+    border-bottom: 0 solid #2A2A32;
+    opacity: 0;
+    transition: max-height 0.4s ease, opacity 0.3s ease, padding 0.4s ease;
+}
+
+.parcours-details.is-open {
+    padding: 1.5rem;
+    border-bottom-width: 1px;
+    opacity: 1;
+}
+
+.parcours-details h3 {
+    margin-bottom: 1rem;
+    color: #A29CFF;
+    font-size: 1rem;
+}
+
+.parcours-details ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 0.8rem 1.5rem;
+    padding: 0;
+    list-style: none;
+}
+
+.parcours-details li {
+    position: relative;
+    padding-left: 1rem;
+    color: #C4C4CC;
+    line-height: 1.5;
+}
+
+.parcours-details li::before {
+    position: absolute;
+    left: 0;
+    color: #A29CFF;
+    content: "•";
+}
+
+@media (max-width: 600px) {
+    .parcours {
+        width: min(100% - 2rem, 900px);
+        padding: 3.5rem 0 4rem;
+    }
+
+    .parcours-intro {
+        margin-bottom: 2rem;
+    }
+
+    .parcours-toggle {
+        min-height: 96px;
+        gap: 0.9rem;
+        padding: 1.1rem;
+    }
+
+    .parcours-details.is-open {
+        padding: 1.25rem 1.1rem;
+    }
+}

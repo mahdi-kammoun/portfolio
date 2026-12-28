@@ -1,0 +1,151 @@
+.quiz {
+    width: min(100% - 2rem, 850px);
+    margin: 0 auto;
+    padding: 4rem 0 5rem;
+    color: #fff;
+}
+
+.quiz-intro {
+    margin-bottom: 2rem;
+}
+
+.quiz-label,
+.question-category {
+    color: #A29CFF;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.quiz-intro h1 {
+    margin: 0.6rem 0;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.quiz-intro > p:last-child {
+    color: #91919A;
+    line-height: 1.6;
+}
+
+.question-list {
+    display: grid;
+    gap: 1rem;
+}
+
+.question-card {
+    min-width: 0;
+    padding: 1.5rem;
+    border: 1px solid #2A2A32;
+    border-radius: 12px;
+    background-color: #121218;
+}
+
+.question-card legend {
+    padding: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.question-category {
+    margin: 0.6rem 0 1rem;
+    font-size: 0.7rem;
+}
+
+.answer-option {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-top: 0.6rem;
+    padding: 0.75rem;
+    border: 1px solid #2A2A32;
+    border-radius: 8px;
+    color: #C4C4CC;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.answer-option:hover,
+.answer-option:focus-within {
+    border-color: #A29CFF;
+    background-color: #1A1925;
+}
+
+.answer-option input {
+    accent-color: #A29CFF;
+}
+
+.answer-option.is-correct {
+    border-color: #54C98B;
+    background-color: #10251B;
+    color: #D7F8E4;
+}
+
+.answer-option.is-wrong {
+    border-color: #E27676;
+    background-color: #2A1719;
+    color: #FFE0E0;
+}
+
+.quiz-message {
+    min-height: 1.5rem;
+    margin-top: 1rem;
+    color: #FF9B9B;
+}
+
+.quiz-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.quiz-button {
+    padding: 0.8rem 1.2rem;
+    border: 1px solid #A29CFF;
+    border-radius: 8px;
+    background-color: #A29CFF;
+    color: #0A0A0D;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.quiz-button:hover {
+    background-color: #BCB7FF;
+}
+
+.quiz-button-secondary {
+    background-color: transparent;
+    color: #A29CFF;
+}
+
+.quiz-button-secondary:hover {
+    background-color: #1A1925;
+}
+
+.quiz-result {
+    margin-top: 1.25rem;
+    padding: 1rem;
+    border: 1px solid #383744;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .quiz {
+        padding: 3rem 0 4rem;
+    }
+
+    .question-card {
+        padding: 1.1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .answer-option {
+        transition: none;
+    }
+}

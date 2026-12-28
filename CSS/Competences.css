@@ -1,0 +1,112 @@
+.competences {
+    width: min(100% - 3rem, 1100px);
+    margin: 0 auto;
+    padding: 5rem 0 6rem;
+    color: #fff;
+}
+
+.competences-intro {
+    margin-bottom: 2.5rem;
+}
+
+.competences-eyebrow {
+    color: #A29CFF;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.competences-intro h1 {
+    margin: 0.75rem 0;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.competences-intro > p:last-child {
+    color: #91919A;
+    line-height: 1.7;
+}
+
+.competences-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.competence-card {
+    padding: 1.75rem;
+    border: 1px solid #2A2A32;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #15151C, #0E0E13);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.competence-card:hover {
+    transform: translateY(-4px);
+    border-color: #A29CFF;
+}
+
+.competence-card h2 {
+    margin-bottom: 1.5rem;
+    color: #fff;
+    font-size: 1.25rem;
+}
+
+.competence-list {
+    display: grid;
+    gap: 1.2rem;
+    padding: 0;
+    list-style: none;
+}
+
+.competence-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+    color: #C4C4CC;
+    font-size: 0.95rem;
+}
+
+.competence-label span:last-child {
+    color: #A29CFF;
+    font-weight: 600;
+}
+
+.progress-track {
+    height: 9px;
+    overflow: hidden;
+    border-radius: 999px;
+    background-color: #292832;
+}
+
+.progress-fill {
+    display: block;
+    width: 0;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #766FDC, #A29CFF);
+    transition: width 1s ease;
+}
+
+@media (max-width: 700px) {
+    .competences {
+        width: min(100% - 2rem, 1100px);
+        padding: 3.5rem 0 4rem;
+    }
+
+    .competences-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .competence-card {
+        padding: 1.4rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .competence-card,
+    .progress-fill {
+        transition: none;
+    }
+}
